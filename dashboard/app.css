@@ -142,7 +142,7 @@ tbody tr[data-selected="true"] { background: #2a2113; box-shadow: inset 3px 0 0 
 .equation { display: grid; gap: var(--step-2); font-family: var(--font-num); font-size: 13px; }
 .equation div { display: flex; justify-content: space-between; gap: var(--step-3); }
 .equation span { color: var(--muted); }
-.equation b { font-weight: 500; }
+.equation b { font-weight: 500; min-width: 0; white-space: normal; overflow-wrap: anywhere; text-align: right; }
 .equation .hl { color: var(--accent); }
 .check { margin-top: var(--step-2); font-size: 13px; }
 .check.ok { color: var(--positive); }
